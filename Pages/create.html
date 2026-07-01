@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le jeu du Vendredi</title>
+<link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a href="../Pages/index.html" class="brand">Le jeu du Vendredi</a>
+      <img src="../Medias/logo.avif" alt="Stratow logo"/>
+      <nav>
+        <a href="../Pages/index.html">Accueil</a>
+        <a href="../Pages/create.html">Créer</a>
+        <a href="../Pages/prequiz.html">Jouer</a>
+        <a href="../Pages/community/community.html">Communauté</a>
+        <a href="../Pages/community/login.html">Compte</a>
+      </nav>
+    </header>
+
+    <section>
+      <h1>Créer un quiz</h1>
+      <p>Donnez un titre à votre quiz, ajoutez vos questions une par une, puis publiez-le dans la communauté.</p>
+    </section>
+
+    <section class="panel">
+        <label for="quiz-title">Titre du quiz</label>
+        <input type="text" id="quiz-title" placeholder="Quiz du vendredi" />
+    </section>
+
+    <section class="panel">
+      <div class="quiz-progress" style="margin-bottom:18px;">
+        <span class="scoreboard" id="question-counter">QUESTION N°1</span>
+        <span class="muted" id="edit-indicator" style="display:none; font-size:13px;">modification d'une question existante</span>
+      </div>
+
+      <div class="field">
+        <label for="question-text">Votre question</label>
+        <input type="text" id="question-text" placeholder="Entrez votre question"/>
+      </div>
+
+      <div class="field">
+        <label>Type de question</label>
+        <div class="segmented-control" id="question-type">
+          <button type="button" class="segment is-active" data-type="multiple">Autre / choix multiple</button>
+          <button type="button" class="segment" data-type="truefalse">Vrai / Faux</button>
+        </div>
+      </div>
+
+      <label style="font-size:13px; font-weight:700; letter-spacing:0.03em; color:var(--cream-dim); text-transform:uppercase; display:block; margin-bottom:8px;">
+        Réponses possibles (cochez la ou les bonnes réponses)
+      </label>
+      <div class="answers-grid" id="answers-grid">
+        <!-- généré en JS -->
+      </div>
+
+      <div class="error-message" id="form-error"></div>
+
+      <div class="form-actions">
+        <button class="buzzer" id="add-question-btn">Ajouter la question</button>
+        <button class="buzzer buzzer--ghost" id="cancel-edit-btn" style="display:none;">Annuler la modification</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 style="font-size:18px; text-transform:none; margin-bottom:16px;">Questions ajoutées</h2>
+
+      <table class="questions-table" id="questions-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Question</th>
+            <th>Bonnes réponses</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="questions-tbody"></tbody>
+      </table>
+
+      <div class="empty-state" id="empty-state">
+        Aucune question pour le moment. Ajoutez-en une ci-dessus pour commencer.
+      </div>
+    </section>
+
+    <section class="panel" style="display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+      <div>
+        <strong id="total-questions-label">0 questions</strong>
+      </div>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a class="buzzer" id="start-quiz-link" href="../Pages/prequiz.html">Commencer le quiz</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <label for="quiz-tags">Tags pour la communauté</label>
+      <input type="text" id="quiz-tags" placeholder="Ex: Histoire, Sport, Culture" />
+      <p class="muted">Séparez les tags avec des virgules.</p>
+      <div class="form-actions">
+        <button class="buzzer buzzer--mint" id="publish-btn">Publier dans la communauté</button>
+      </div>
+      <div class="error-message" id="publish-message"></div>
+    </section>
+  </div>
+  <script src="../Javascript/storage.js"></script>
+  <script src="../Javascript/create.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le jeu du Vendredi</title>
+<link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <a href="../Pages/index.html" class="brand">Le jeu du Vendredi</a>
+      <img src="../Medias/logo.avif" alt="Stratow logo"/>
+      <nav>
+        <a href="../Pages/index.html">Accueil</a>
+        <a href="../Pages/create.html">Créer</a>
+        <a href="../Pages/prequiz.html">Jouer</a>
+        <a href="../Pages/community/community.html">Communauté</a>
+        <a href="../Pages/community/login.html">Compte</a>
+      </nav>
+    </header>
+
+      <h1>Le jeu <span class="accent">du vendredi</span></h1>
+      <p>
+        Le jeu du vendredi ! Créez un quiz ou choisissez-en un dans la communauté, puis jouez.
+      </p>
+
+      <p class="muted" id="prequiz-status"></p>
+
+      <button class="buzzer" id="start-btn">Commencer le quiz</button>
+  </div>
+
+  <script src="../Javascript/storage.js"></script>
+  <script src="../Javascript/prequiz.js"></script>
+</body>
+</html>

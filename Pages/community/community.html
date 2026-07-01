@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le jeu du Vendredi</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+    <div class="page">
+        <header class="site-header">
+            <a href="../index.html" class="brand">Le jeu du Vendredi</a>
+            <img src="/Medias/logo.avif" alt="Stratow logo" />
+            <nav>
+                <a href="../index.html">Accueil</a>
+                <a href="../create.html">Créer</a>
+                <a href="../prequiz.html">Jouer</a>
+                <a href="community.html">Communauté</a>
+                <a href="login.html">Compte</a>
+            </nav>
+        </header>
+
+        <main class="community-page">
+            <section class="community-filters">
+                <h2>Filtres</h2>
+                <div class="tag-list" id="tagList" aria-label="Liste des tags"></div>
+            </section>
+
+            <div class="community-content">
+                <aside class="leaderboard" id="leaderboardSection">
+                    <h2>Classement</h2>
+                    <ul class="leaderboard-list" id="leaderboardList"></ul>
+                </aside>
+
+                <section class="quiz-grid" id="quizGridSection">
+                    <h2>Quiz disponibles</h2>
+                    <div class="quiz-cards" id="quizCards"></div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="/Javascript/storage.js"></script>
+    <script src="/Javascript/community/community.js"></script>
+</body>
+
+</html>
+
+<!--
+Sous la navbar, il y a une liste des tags existants dans l'ordre alphabétique. On peut défiler et les sélectionner, ils agissent comme des filtres pour les quizs existants.
+À droite, il y a un leader board, avec tous les utilisateurs, et leur score total à côté de leur pseudo et leur rang, avec leur success rate. Le premier du leader board est
+le joueur avec le ratio: Nombre de points totaux/Moyenne du pourcentage de réussite total sur les quizz. Sur le reste de la page, il y a une grille (3 par ligne) de tous les quiz
+existants, avec leur titre, leur auteur, leur score moyen et le nombre de joueurs ayant joué à ce quiz. En cliquant sur un quiz, on est redirigé vers la page du quiz.
