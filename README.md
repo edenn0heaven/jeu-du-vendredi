@@ -1,6 +1,6 @@
 # README
 
-Bienvenue sur le Jeu du Vendredi ! Ce site a été développé par Louis Vanème (stage de seconde) entre le mercredi 17 et le vendredi 19 juin 2026.
+Bienvenue sur le Jeu du Vendredi ! Ce site a été développé par Louis (stage de seconde) entre le mercredi 17 et le vendredi 19 juin 2026.
 ## Lancer le site
 Allez dans le dossier racine du projet. Puis, exécutez server.py (\dossier\server.py), puis, suivez les instructions dans la console. Ou bien rendez vous sur http://localhost:5000/ et profitez du Jeu du Vendredi !
 ## En cas de problème d'initialisation
